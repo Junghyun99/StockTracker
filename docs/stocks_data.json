@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T23:00:48.868364",
+  "last_updated": "2026-12-08T08:07:28.571825",
   "stocks": [
     {
       "code": "000660.KS",
@@ -8,7 +8,7 @@
       "recent_high": 1898247.7510190217,
       "recent_high_date": "2026-09-22",
       "decline_rate": 34.992679467811236,
-      "last_updated": "2026-12-07T23:00:47.798649",
+      "last_updated": "2026-12-08T08:07:27.445194",
       "error_message": null,
       "status": "success",
       "market_type": "KRX",
@@ -17,7 +17,7 @@
       "recent_high_formatted": "1,898,248원",
       "decline_rate_formatted": "34.99%",
       "decline_status": "high",
-      "last_updated_formatted": "2026-12-07 23:00",
+      "last_updated_formatted": "2026-12-08 08:07",
       "market_display": "한국"
     },
     {
@@ -27,7 +27,7 @@
       "recent_high": 280634.875,
       "recent_high_date": "2026-09-23",
       "decline_rate": 33.89987612908054,
-      "last_updated": "2026-12-07T23:00:47.646670",
+      "last_updated": "2026-12-08T08:07:27.247572",
       "error_message": null,
       "status": "success",
       "market_type": "KRX",
@@ -36,26 +36,26 @@
       "recent_high_formatted": "280,635원",
       "decline_rate_formatted": "33.90%",
       "decline_status": "high",
-      "last_updated_formatted": "2026-12-07 23:00",
+      "last_updated_formatted": "2026-12-08 08:07",
       "market_display": "한국"
     },
     {
       "code": "035420.KS",
       "name": "NAVER",
       "current_price": 161300.0,
-      "recent_high": 219500.0,
-      "recent_high_date": "2026-09-08",
-      "decline_rate": 26.514806378132118,
-      "last_updated": "2026-12-07T23:00:47.934686",
+      "recent_high": 216000.0,
+      "recent_high_date": "2026-09-09",
+      "decline_rate": 25.324074074074076,
+      "last_updated": "2026-12-08T08:07:27.622628",
       "error_message": null,
       "status": "success",
       "market_type": "KRX",
       "original_code": "035420.KS",
       "current_price_formatted": "161,300원",
-      "recent_high_formatted": "219,500원",
-      "decline_rate_formatted": "26.51%",
+      "recent_high_formatted": "216,000원",
+      "decline_rate_formatted": "25.32%",
       "decline_status": "medium",
-      "last_updated_formatted": "2026-12-07 23:00",
+      "last_updated_formatted": "2026-12-08 08:07",
       "market_display": "한국"
     },
     {
@@ -65,7 +65,7 @@
       "recent_high": 558.0719712336797,
       "recent_high_date": "2026-11-04",
       "decline_rate": 17.829593500189752,
-      "last_updated": "2026-12-07T23:00:48.273394",
+      "last_updated": "2026-12-08T08:07:28.025112",
       "error_message": null,
       "status": "success",
       "market_type": "US",
@@ -74,7 +74,7 @@
       "recent_high_formatted": "$558.07",
       "decline_rate_formatted": "17.83%",
       "decline_status": "medium",
-      "last_updated_formatted": "2026-12-07 23:00",
+      "last_updated_formatted": "2026-12-08 08:07",
       "market_display": "미국"
     },
     {
@@ -84,7 +84,7 @@
       "recent_high": 360.8299865722656,
       "recent_high_date": "2026-11-13",
       "decline_rate": 3.151067134191842,
-      "last_updated": "2026-12-07T23:00:48.108562",
+      "last_updated": "2026-12-08T08:07:27.836706",
       "error_message": null,
       "status": "success",
       "market_type": "US",
@@ -93,7 +93,7 @@
       "recent_high_formatted": "$360.83",
       "decline_rate_formatted": "3.15%",
       "decline_status": "low",
-      "last_updated_formatted": "2026-12-07 23:00",
+      "last_updated_formatted": "2026-12-08 08:07",
       "market_display": "미국"
     }
   ],
