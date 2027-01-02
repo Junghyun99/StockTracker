@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T23:50:42.094979",
+  "last_updated": "2027-01-02T04:26:58.770584",
   "stocks": [
     {
       "code": "000660.KS",
@@ -8,7 +8,7 @@
       "recent_high": 1802109.174139876,
       "recent_high_date": "2026-10-06",
       "decline_rate": 37.62864003306176,
-      "last_updated": "2027-01-01T23:50:40.866863",
+      "last_updated": "2027-01-02T04:26:57.842077",
       "error_message": null,
       "status": "success",
       "market_type": "KRX",
@@ -17,7 +17,7 @@
       "recent_high_formatted": "1,802,109원",
       "decline_rate_formatted": "37.63%",
       "decline_status": "high",
-      "last_updated_formatted": "2027-01-01 23:50",
+      "last_updated_formatted": "2027-01-02 04:26",
       "market_display": "한국"
     },
     {
@@ -27,7 +27,7 @@
       "recent_high": 279500.0,
       "recent_high_date": "2026-10-07",
       "decline_rate": 36.994633273703045,
-      "last_updated": "2027-01-01T23:50:40.606413",
+      "last_updated": "2027-01-02T04:26:57.694606",
       "error_message": null,
       "status": "success",
       "market_type": "KRX",
@@ -36,7 +36,7 @@
       "recent_high_formatted": "279,500원",
       "decline_rate_formatted": "36.99%",
       "decline_status": "high",
-      "last_updated_formatted": "2027-01-01 23:50",
+      "last_updated_formatted": "2027-01-02 04:26",
       "market_display": "한국"
     },
     {
@@ -46,7 +46,7 @@
       "recent_high": 197900.0,
       "recent_high_date": "2026-11-11",
       "decline_rate": 21.627084386053564,
-      "last_updated": "2027-01-01T23:50:41.052932",
+      "last_updated": "2027-01-02T04:26:57.979200",
       "error_message": null,
       "status": "success",
       "market_type": "KRX",
@@ -55,7 +55,7 @@
       "recent_high_formatted": "197,900원",
       "decline_rate_formatted": "21.63%",
       "decline_status": "medium",
-      "last_updated_formatted": "2027-01-01 23:50",
+      "last_updated_formatted": "2027-01-02 04:26",
       "market_display": "한국"
     },
     {
@@ -65,7 +65,7 @@
       "recent_high": 558.0719712336797,
       "recent_high_date": "2026-11-04",
       "decline_rate": 18.055372580769557,
-      "last_updated": "2027-01-01T23:50:41.548146",
+      "last_updated": "2027-01-02T04:26:58.317520",
       "error_message": null,
       "status": "success",
       "market_type": "US",
@@ -74,7 +74,7 @@
       "recent_high_formatted": "$558.07",
       "decline_rate_formatted": "18.06%",
       "decline_status": "medium",
-      "last_updated_formatted": "2027-01-01 23:50",
+      "last_updated_formatted": "2027-01-02 04:26",
       "market_display": "미국"
     },
     {
@@ -84,7 +84,7 @@
       "recent_high": 360.8299865722656,
       "recent_high_date": "2026-11-13",
       "decline_rate": 6.512762484969777,
-      "last_updated": "2027-01-01T23:50:41.347268",
+      "last_updated": "2027-01-02T04:26:58.174421",
       "error_message": null,
       "status": "success",
       "market_type": "US",
@@ -93,7 +93,7 @@
       "recent_high_formatted": "$360.83",
       "decline_rate_formatted": "6.51%",
       "decline_status": "low",
-      "last_updated_formatted": "2027-01-01 23:50",
+      "last_updated_formatted": "2027-01-02 04:26",
       "market_display": "미국"
     }
   ],
